@@ -1,5 +1,5 @@
 Welcome to the Pacman wiki!
-# UoM COMP90054 Contest Project
+# Contest Project
 
 This Wiki can be used as external documentation to the project.
 1. [Home](home)
